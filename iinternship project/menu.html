@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - FoodExpress</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+  <h1>🍴 FoodExpress</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="orders.html">My Orders</a>
+    <a href="login.html" id="authLink">Login</a>
+    <!-- Cart icon with counter -->
+    <a href="orders.html" class="cart-nav">
+      🛒 Cart (<span id="cartCount">0</span>)
+    </a>
+  </nav>
+</header>
+
+
+  <!-- Menu Navigation -->
+  <div class="menu-nav">
+    <a href="#burgers">🍔 Burgers</a>
+    <a href="#pizzas">🍕 Pizzas</a>
+    <a href="#drinks">🥤 Drinks</a>
+    <a href="#desserts">🍩 Desserts</a>
+    <a href="#salads">🥗 Salads</a>
+  </div>
+
+  <!-- Burgers -->
+  <section id="burgers" class="menu-section">
+    <h2>🍔 Burgers</h2>
+    <div class="menu-grid">
+      <div class="card animate">
+        <img src="chess.jpg" alt="Cheese Burger">
+        <h3>Cheese Burger</h3>
+        <p>₹150</p>
+        <button onclick="addToCart('Cheese Burger',150)">Add to Cart</button>
+      </div>
+      <div class="card animate">
+        <img src="SMS burger.jpg.png" alt="Veg Burger">
+        <h3>Veggie Burger</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Veggie Burger',120)">Add to Cart</button>
+      </div>
+      <div class="card animate">
+        <img src="chicken.jpg" alt="Non-veg Burger">
+        <h3>Chicken Burger</h3>
+        <p>₹250</p>
+        <button onclick="addToCart('Non-veg Burger',250)">Add to Cart</button>
+      </div>
+      <div class="card animate">
+        <img src="chicke.jpg" alt="Non-veg Burger">
+        <h3>Chicken Burger</h3>
+        <p>₹170</p>
+        <button onclick="addToCart('Non-veg Burger',170)">Add to Cart</button>
+      </div>
+    </div>
+</section>
+
+  <!-- Pizzas -->
+  <section id="pizzas" class="menu-section">
+    <h2>🍕 Pizzas</h2>
+    <div class="menu-grid">
+      <div class="card animate">
+        <img src="margrita.jpg" alt="Margherita Pizza">
+        <h3>Margherita Pizza</h3>
+        <p>₹250</p>
+        <button onclick="addToCart('Margherita Pizza',250)">Add to Cart</button>
+      </div>
+      <div class="card animate">
+        <img src="paproni.jpg" alt="Pepperoni Pizza">
+        <h3>Pepperoni Pizza</h3>
+        <p>₹300</p>
+        <button onclick="addToCart('Pepperoni Pizza',300)">Add to Cart</button>
+      </div>
+      <div class="card animate">
+        <img src="vegetable pizza.png" alt="vegetable Pizza">
+        <h3>Vegetable Pizza</h3>
+        <p>₹300</p>
+        <button onclick="addToCart('Pepperoni Pizza',300)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Drinks -->
+  <section id="drinks" class="menu-section">
+    <h2>🥤 Drinks</h2>
+    <div class="menu-grid">
+      <div class="card animate">
+        <img src="cold.jpg"   alt="Coke">
+        <h3>Cold Drink</h3>
+        <p>₹60</p>
+        <button onclick="addToCart('Cold Drink',60)">Add to Cart</button>
+      </div>
+      <div class="card animate">
+        <img src="juice.jpg" alt="Juice">
+        <h3>Fresh Juice</h3>
+        <p>₹80</p>
+        <button onclick="addToCart('Fresh Juice',80)">Add to Cart</button>
+      </div>
+      <div class="card animate">
+        <img src="mango shake.png" alt="Juice">
+        <h3>Mango Shake</h3>
+        <p>₹100</p>
+        <button onclick="addToCart('Fresh Juice',80)">Add to Cart</button>
+      </div><div class="card animate">
+        <img src="Banana shake.png" alt ="Banana shake">
+        <h3>Banana shake</h3>
+        <p>₹180</p>
+        <button onclick="addToCart('Fresh Juice',80)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Desserts -->
+  <section id="desserts" class="menu-section">
+    <h2>🍩 Desserts</h2>
+    <div class="menu-grid">
+      <div class="card animate">
+        <img src="nuts.jpg" alt="Donuts">
+        <h3>Chocolate Donuts</h3>
+        <p>₹90</p>
+        <button onclick="addToCart('Chocolate Donuts',90)">Add to Cart</button>
+      </div>
+      <div class="card animate">
+        <img src="ice.jpg" alt="Ice Cream">
+        <h3>Ice Cream</h3>
+        <p>₹70</p>
+        <button onclick="addToCart('Ice Cream',70)">Add to Cart</button>
+      </div>
+       <div class="card animate">
+        <img src="Banana ice-cream.png" alt="Banana ice-cream">
+        <h3>Banana ice-cream</h3>
+        <p>₹150</p>
+        <button onclick="addToCart('Ice Cream',70)">Add to Cart</button>
+      </div>
+       <div class="card animate">
+        <img src="strawberry ice -cream.png" alt="strawberry Ice-cream">
+        <h3>strawberry Ice-cream</h3>
+        <p>₹200</p>
+        <button onclick="addToCart('Ice Cream',70)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Salads -->
+  <section id="salads" class="menu-section">
+    <h2>🥗 Salads</h2>
+    <div class="menu-grid">
+      <div class="card animate">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80" alt="Fresh Salad">
+        <h3>Fresh Salad</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Fresh Salad',120)">Add to Cart</button>
+      </div>
+      <div class="card animate">
+        <img src="GREEN SALAD1.png" alt="Salad">
+        <h3>Greek Salad</h3>
+        <p>₹200</p>
+        <button onclick="addToCart('Greek Salad',150)">Add to Cart</button>
+      </div>
+       <div class="card animate">
+        <img src="GREEN SALAD.png" alt="GREEN SALAD">
+        <h3>GREEN SALAD</h3>
+        <p>₹150</p>
+        <button onclick="addToCart('Greek Salad',150)">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>🍴 FoodExpress</h2>
+        <p>Delicious food delivered at your doorstep 🚀</p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">🏠 Home</a></li>
+          <li><a href="orders.html">📦 My Orders</a></li>
+          <li><a href="login.html">🔑 Login</a></li>
+          <li><a href="signup.html">📝 Signup</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p>📍 123 Food Street, Delhi, India</p>
+        <p>📞 +91 98765 43210</p>
+        <p>📧 support@foodexpress.com</p>
+      </div>
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <a href="#">🌐 Facebook</a>
+        <a href="#">📸 Instagram</a>
+        <a href="#">🐦 Twitter</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 FoodExpress | All Rights Reserved ❤</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

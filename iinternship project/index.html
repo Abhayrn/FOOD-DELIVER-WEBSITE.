@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodExpress</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+  <h1>🍴 FoodExpress</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="orders.html">My Orders</a>
+    <a href="login.html" id="authLink">Login</a>
+    <!-- Cart icon with counter -->
+    <a href="orders.html" class="cart-nav">
+      🛒 Cart (<span id="cartCount">0</span>)
+    </a>
+  </nav>
+</header>
+
+
+  <section class="hero">
+    ORDER WILL BE DELIVERED IN 10 MINUTES.
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu">
+    <!-- Burger -->
+    <div class="card animate">
+      <img src="chess.jpg" alt="Burger">
+      <h3>Cheese Burger</h3>
+      <p>Juicy beef burger with cheese</p>
+      <p>₹150</p>
+      <button onclick="addToCart('Cheese Burger',150)">Add to Cart</button>
+    </div>
+
+    <!-- Pizza -->
+    <div class="card animate">
+      <img src="margrita.jpg" alt="Pizza">
+      <h3>Margherita Pizza</h3>
+      <p>Classic cheese pizza</p>
+      <p>₹250</p>
+      <button onclick="addToCart('Margherita Pizza',250)">Add to Cart</button>
+    </div>
+
+    <!-- Salad -->
+    <div class="card animate">
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80" alt="Salad">
+      <h3>Fresh Salad</h3>
+      <p>Healthy & refreshing</p>
+      <p>₹120</p>
+      <button onclick="addToCart('Fresh Salad',120)">Add to Cart</button>
+    </div>
+
+    <!-- Drinks -->
+    <div class="card animate">
+      <img src="cold.jpg" alt="Coke">
+      <h3>Cold Drink</h3>
+      <p>Refreshing chilled beverage</p>
+      <p>₹60</p>
+      <button onclick="addToCart('Cold Drink',60)">Add to Cart</button>
+    </div>
+
+    <!-- Pasta -->
+    <div class="card animate">
+      <img src="pasta.jpg" alt="Pasta">
+      <h3>Italian Pasta</h3>
+      <p>Creamy Alfredo pasta</p>
+      <p>₹180</p>
+      <button onclick="addToCart('Italian Pasta',180)">Add to Cart</button>
+    </div>
+
+    <!-- Donuts -->
+    <div class="card animate">
+      <img src="nuts.jpg" alt="Donuts">
+      <h3>Chocolate Donuts</h3>
+      <p>Sweet & soft with chocolate glaze</p>
+      <p>₹90</p>
+      <button onclick="addToCart('Chocolate Donuts',90)">Add to Cart</button>
+    </div>
+  </section>
+
+  <!-- Cart -->
+  <div class="cart" id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <p><strong>Total: ₹<span id="total">0</span></strong></p>
+    <button class="checkout" onclick="checkout()">Place Order</button>
+  </div>
+
+
+   <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>🍴 FoodExpress</h2>
+        <p>Delicious food delivered at your doorstep 🚀</p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">🏠 Home</a></li>
+          <li><a href="orders.html">📦 My Orders</a></li>
+          <li><a href="login.html">🔑 Login</a></li>
+          <li><a href="signup.html">📝 Signup</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p>📍 123 Food Street, Delhi, India</p>
+        <p>📞 ‪+91 98765 43210‬</p>
+        <p>📧 support@foodexpress.com</p>
+      </div>
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <a href="#">🌐 Facebook</a>
+        <a href="#">📸 Instagram</a>
+        <a href="#">🐦 Twitter</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 FoodExpress | All Rights Reserved ❤</p>
+    </div>
+  </footer>
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
